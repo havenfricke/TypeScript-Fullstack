@@ -1,5 +1,3 @@
-### The Underground Portal
-
 ### Getting Started (Client + Server)
 
 To install necessary packages / libraries:
