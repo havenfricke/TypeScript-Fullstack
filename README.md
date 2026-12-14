@@ -1,7 +1,5 @@
 ### The Underground Portal
 
-Web portal for: https://github.com/havenfricke/the_underground
-
 ### Getting Started (Client + Server)
 
 To install necessary packages / libraries:
